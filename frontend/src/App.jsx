@@ -1,7 +1,9 @@
+import "./App.css";
 import { useEffect, useState } from "react";
 import axios from "axios";
 import TaskForm from "./components/TaskForm.jsx";
 import TaskList from "./components/TaskList.jsx";
+
 
 const API_URL = "http://localhost:8000/tasks";
 
@@ -118,7 +120,7 @@ function App() {
 
   return (
     <div className="app">
-      <h1>Task Manager</h1>
+      <h1 style={{ textAlign: "center" }}>Task Manager</h1>
 
       {error && <p className="error">{error}</p>}
 

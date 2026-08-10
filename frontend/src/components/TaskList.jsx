@@ -6,7 +6,7 @@ function TaskList({ tasks, onStatusChange, onDelete }) {
   }
 
   return (
-    <div>
+    <div style={{ display: "grid" , gridTemplateColumns: 'repeat(3 , 1fr)' , gap: "20px"}}>
       {tasks.map((task) => (
         <TaskItem
           key={task._id}
